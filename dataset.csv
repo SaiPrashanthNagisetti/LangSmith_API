@@ -1,0 +1,6 @@
+question,answer
+"What is LangSmith used for?","LangSmith is used to trace, debug, and evaluate LLM applications."
+"Why should developers log traces?","Developers log traces to understand model behavior, debug failures, and improve prompts."
+"What is a LangSmith dataset?","A LangSmith dataset is a collection of input–output examples used to evaluate or improve an LLM app."
+"How do projects help in LangSmith?","Projects group related traces so different apps, experiments, or environments stay organized."
+"What is an evaluation in LangSmith?","An evaluation runs a model or prompt over a dataset and scores the outputs with automatic or manual metrics."

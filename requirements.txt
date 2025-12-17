@@ -1,0 +1,14 @@
+llama-index
+llama-index-core
+llama-index-embeddings-ollama
+llama-index-llms-ollama
+llama-index-vector-stores-chroma
+langchain-core
+chromadb
+requests
+langsmith
+python-dotenv
+presidio-analyzer
+presidio-anonymizer
+llama-index-llms-langchain
+llama-index-callbacks-langsmith
